@@ -1,6 +1,12 @@
 # compile.sh
 
+set -e
 mkdir -p build/
+
+ld -V 2>&1 | grep -q i386pep || {
+    echo "Your ld does not support i386pep??? oh shit"
+    exit 1
+}
 
 # compile the kernel
 gcc -c \
