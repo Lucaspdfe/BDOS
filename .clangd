@@ -1,0 +1,18 @@
+# .clangd
+
+CompileFlags:
+  Add:
+    - -x
+    - c
+    - -ffreestanding
+    - -fno-stack-protector
+    - -fno-pic
+    - -mno-red-zone
+    - -fshort-wchar
+    - -fno-ident
+    - -mcmodel=large
+    - -Wall
+    - -Wextra
+    - -Werror
+    - -Isrc/boot
+
